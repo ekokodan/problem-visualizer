@@ -1,0 +1,5 @@
+{
+  "name": "Problem Viz Pro",
+  "description": "An advanced educational tool that visualizes complex problems in Math, Science, and Linguistics using Gemini 3 Pro models. Converts text and image inputs into clear, accurate conceptual diagrams.",
+  "requestFramePermissions": []
+}
